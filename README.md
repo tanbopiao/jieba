@@ -786,3 +786,15 @@ Segmentation speed
 * 400 KB / Second in Default Mode
 * Test Env: Intel(R) Core(TM) i7-2600 CPU @ 3.4GHz；《围城》.txt
 
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：fxsjy/jieba（未归档，实质停更，末次提交 2024-08）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：中文分词事实标准的保存样本：前缀词典＋动态规划＋HMM 的纯 Python 实现，零依赖、易读易改
+- 保存价值：中文分词算法的最小可读实现参照；词典工程与性能调优（自定义词典、并行模式）样本
+- 利用方案：深读（分词主链路与 HMM）；粤语标注产线分词基线候选；考题待提炼
